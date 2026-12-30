@@ -47,6 +47,6 @@ The videos and notebooks for this module are in preparation. Subscribe on [YouTu
 
 [![YouTube](https://img.shields.io/badge/YouTube-@prakashukhalkar-FF0000?logo=youtube&logoColor=white)](https://www.youtube.com/@prakashukhalkar) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Prakash%20Ukhalkar-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/prakash-ukhalkar) [![GitHub](https://img.shields.io/badge/GitHub-learn--with--prakash--ukhalkar-181717?logo=github&logoColor=white)](https://github.com/learn-with-prakash-ukhalkar)
 
-© 2026 Prakash Ukhalkar · [MIT License](../LICENSE)
+© 2027 Prakash Ukhalkar · [MIT License](../LICENSE)
 
 </div>

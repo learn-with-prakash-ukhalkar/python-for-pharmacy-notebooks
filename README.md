@@ -105,7 +105,7 @@ See [CITATION.cff](CITATION.cff), or use GitHub's *Cite this repository* button.
 
 ## License
 
-Released under the [MIT License](LICENSE). Copyright © 2026 Prakash Ukhalkar.
+Released under the [MIT License](LICENSE). Copyright © 2027 Prakash Ukhalkar.
 
 ---
 
