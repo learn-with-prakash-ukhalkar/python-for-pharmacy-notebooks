@@ -1,0 +1,22 @@
+# Python packages for the "Python for Pharmacy" notebooks.
+# Module 1 needs nothing beyond Python itself (and Jupyter, if you work locally).
+# Install with:  pip install -r requirements.txt
+
+# Notebooks
+jupyter
+ipykernel
+
+# Module 3: data handling
+numpy
+pandas
+openpyxl            # read and write Excel files
+
+# Module 4: visualization and statistics
+matplotlib
+seaborn
+scipy
+
+# Module 5: cheminformatics and machine learning
+rdkit
+scikit-learn
+requests            # public databases such as PubChem and ChEMBL

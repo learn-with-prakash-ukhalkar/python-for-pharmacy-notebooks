@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use these notebooks, please cite them as below."
+title: "Python for Pharmacy: Notebooks"
+type: software
+authors:
+  - family-names: Ukhalkar
+    given-names: Prakash
+repository-code: "https://github.com/learn-with-prakash-ukhalkar/python-for-pharmacy-notebooks"
+url: "https://www.youtube.com/@prakashukhalkar"
+license: MIT
+date-released: "2026-12-30"
+keywords:
+  - python
+  - pharmacy
+  - jupyter
+  - education
