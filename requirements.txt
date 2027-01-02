@@ -1,5 +1,5 @@
 # Python packages for the "Python for Pharmacy" notebooks.
-# Module 1 needs nothing beyond Python itself (and Jupyter, if you work locally).
+# Modules 1 and 2 need nothing beyond Python itself (and Jupyter, if you work locally).
 # Install with:  pip install -r requirements.txt
 
 # Notebooks
